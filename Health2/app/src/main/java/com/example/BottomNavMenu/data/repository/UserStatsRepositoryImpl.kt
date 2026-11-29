@@ -1,133 +1,122 @@
 package com.example.BottomNavMenu.data.repository
 
-import com.example.BottomNavMenu.data.local.db.dao.UserStatsDao import com.example.health2.data.local.db.entity.UserStatsEntity import com.example.health2.data.remote.api.ApiService import kotlinx.coroutines.flow.Flow
+import com.example.BottomNavMenu.data.local.db.dao.UserStatsDao
+import com.example.BottomNavMenu.data.local.db.entity.UserStatsEntity
+import com.example.BottomNavMenu.data.remote.api.ApiService
+import kotlinx.coroutines.flow.Flow
+import javax.inject.Inject
 
-/**
+class UserStatsRepositoryImpl @Inject constructor(
+    private val userStatsDao: UserStatsDao,
+    private val apiService: ApiService
+) : UserStatsRepository {
 
-Implémentation du repository des statistiques Health2. */ class UserStatsRepositoryImpl( private val userStatsDao: UserStatsDao, private val apiService: ApiService ) {
+    override fun getAllStats(
+        userId: String
+    ): Flow<List<UserStatsEntity>> {
+        return userStatsDao.getAllStats(userId)
+    }
 
-/**
+    override suspend fun getLatestStats(
+        userId: String
+    ): UserStatsEntity? {
+        return userStatsDao.getLatestStats(userId)
+    }
 
-Récupère toutes les statistiques locales. */ fun getAllStats( userId: String ): Flow<List<UserStatsEntity>> {
+    override suspend fun insertStats(
+        stats: UserStatsEntity
+    ): Long {
+        return userStatsDao.insert(
+            stats.copy(isSynced = false)
+        )
+    }
 
-return userStatsDao.getAllStats(userId) }
+    override fun getStatsBetweenDates(
+        userId: String,
+        startDate: Long,
+        endDate: Long
+    ): Flow<List<UserStatsEntity>> {
+        return userStatsDao.getStatsBetweenDates(
+            userId,
+            startDate,
+            endDate
+        )
+    }
 
-/**
+    override suspend fun synchronizeStats(
+        userId: String
+    ): Result<Unit> {
+        return try {
+            val unsyncedStats =
+                userStatsDao.getUnsyncedStats(userId)
 
-Récupère les dernières statistiques. */ suspend fun getLatestStats( userId: String ): UserStatsEntity? {
+            for (stats in unsyncedStats) {
 
-return userStatsDao.getLatestStats(userId) }
+                val response = apiService.uploadUserStats(
+                    userId = userId,
+                    stats = stats
+                )
 
-/**
+                if (!response.isSuccessful) {
+                    return Result.failure(
+                        Exception("Server error: ${response.code()}")
+                    )
+                }
 
-Enregistre une nouvelle mesure localement. */ suspend fun insertStats( stats: UserStatsEntity ): Long {
+                if (response.body() == null) {
+                    return Result.failure(
+                        Exception("Empty server response")
+                    )
+                }
 
-return userStatsDao.insert( stats.copy(isSynced = false) ) }
+                userStatsDao.markAsSynced(
+                    id = stats.id,
+                    syncTimestamp = System.currentTimeMillis()
+                )
+            }
 
-/**
+            Result.success(Unit)
 
-Récupère les statistiques sur une période. */ fun getStatsBetweenDates( userId: String, startDate: Long, endDate: Long ): Flow<List<UserStatsEntity>> {
+        } catch (exception: Exception) {
+            Result.failure(exception)
+        }
+    }
 
-return userStatsDao.getStatsBetweenDates( userId, startDate, endDate ) }
+    override suspend fun refreshStats(
+        userId: String
+    ): Result<Unit> {
+        return try {
+            val response = apiService.getUserStats(userId)
 
-/**
+            if (!response.isSuccessful) {
+                return Result.failure(
+                    Exception("Server error: ${response.code()}")
+                )
+            }
 
-Synchronise les données locales avec le serveur.
-Les données sont d'abord envoyées au serveur.
-Elles sont marquées comme synchronisées uniquement
-après confirmation de la réponse HTTP. */ suspend fun synchronizeStats( userId: String ): Result<Unit> {
+            val remoteStats = response.body()
+                ?: return Result.failure(
+                    Exception("No data received")
+                )
 
-return try {
+            userStatsDao.insertAll(
+                remoteStats.map {
+                    it.copy(isSynced = true)
+                }
+            )
 
- val unsyncedStats =
-     userStatsDao.getUnsyncedStats(userId)
+            Result.success(Unit)
 
- for (stats in unsyncedStats) {
+        } catch (exception: Exception) {
+            Result.failure(exception)
+        }
+    }
 
-     val response = apiService.uploadUserStats(
-         userId = userId,
-         stats = stats
-     )
+    override suspend fun deleteAllStats(userId: String) {
+        userStatsDao.deleteAllStats(userId)
+    }
 
-     if (!response.isSuccessful) {
-
-         return Result.failure(
-             Exception(
-                 "Erreur serveur : ${response.code()}"
-             )
-         )
-     }
-
-     if (response.body() == null) {
-
-         return Result.failure(
-             Exception("Réponse serveur vide")
-         )
-     }
-
-     userStatsDao.markAsSynced(
-         id = stats.id,
-         syncTimestamp = System.currentTimeMillis()
-     )
- }
-
- Result.success(Unit)
-
-
-} catch (exception: Exception) {
-
- Result.failure(exception)
-
-
-} }
-
-/**
-
-Récupère les données distantes et les enregistre
-dans la base locale. */ suspend fun refreshStats( userId: String ): Result<Unit> {
-
-return try {
-
- val response = apiService.getUserStats(userId)
-
- if (!response.isSuccessful) {
-
-     return Result.failure(
-         Exception(
-             "Erreur serveur : ${response.code()}"
-         )
-     )
- }
-
- val remoteStats = response.body()
-     ?: return Result.failure(
-         Exception("Aucune donnée reçue")
-     )
-
- userStatsDao.insertAll(
-     remoteStats.map {
-         it.copy(isSynced = true)
-     }
- )
-
- Result.success(Unit)
-
-
-} catch (exception: Exception) {
-
- Result.failure(exception)
-
-
-} }
-
-/**
-
-Supprime les statistiques locales d'un utilisateur. */ suspend fun deleteAllStats( userId: String ) {
-
-userStatsDao.deleteAllStats(userId) }
-
-/**
-
-Compte les statistiques enregistrées. */ suspend fun countStats( userId: String ): Int {
-
-return userStatsDao.countStats(userId) } }
+    suspend fun countStats(userId: String): Int {
+        return userStatsDao.countStats(userId)
+    }
+}

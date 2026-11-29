@@ -1,4 +1,4 @@
-package com.example.health2.data.remote.response
+package com.example.BottomNavMenu.data.remote.response
 
 import com.google.gson.annotations.SerializedName
 

@@ -11,9 +11,10 @@ dependencyResolutionManagement {
         RepositoriesMode.FAIL_ON_PROJECT_REPOS
     )
 
-    repositories {
+    repositories {       
         google()
         mavenCentral()
+        maven("https://jitpack.io")
     }
 }
 

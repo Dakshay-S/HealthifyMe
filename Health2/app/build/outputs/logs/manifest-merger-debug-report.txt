@@ -23,6 +23,8 @@ MERGED from [androidx.fragment:fragment:1.8.5] /home/essairic/.gradle/caches/tra
 MERGED from [androidx.fragment:fragment-ktx:1.8.5] /home/essairic/.gradle/caches/transforms-4/98bfb57fefbe1b0633baac5dfe202ba3/transformed/fragment-ktx-1.8.5/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.activity:activity:1.9.3] /home/essairic/.gradle/caches/transforms-4/5df5a2d7a82b2f59221653abdcafb7b4/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.activity:activity-ktx:1.9.3] /home/essairic/.gradle/caches/transforms-4/4ce06ac8e7042d974d826e57de14a0c1/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.work:work-runtime-ktx:2.10.5] /home/essairic/.gradle/caches/transforms-4/a86562a627172dec29a8827ca0b39d12/transformed/work-runtime-ktx-2.10.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:17:1-145:12
 MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/essairic/.gradle/caches/transforms-4/9de1054f014179f3a4240b9586b77880/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
 MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/essairic/.gradle/caches/transforms-4/7dcb2394f58d53b02ca5818eaa49c791/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
@@ -39,31 +41,39 @@ MERGED from [androidx.loader:loader:1.0.0] /home/essairic/.gradle/caches/transfo
 MERGED from [androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:17:1-30:12
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/essairic/.gradle/caches/transforms-4/6c0f1d02a0de91e7b4a16fcac4472336/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/essairic/.gradle/caches/transforms-4/681e026ab49a2daba10cda8356b10f78/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.savedstate:savedstate:1.2.1] /home/essairic/.gradle/caches/transforms-4/1010c5a17dbb9f1ca7c21eb96e15ceae/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/essairic/.gradle/caches/transforms-4/ec7b7c9e6ef8c39985122e31d64cd5c5/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/2202eedf05cfbffe87ecf3fca5647328/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/essairic/.gradle/caches/transforms-4/2ee8e2f41aef3a09d2d76e7d299eca12/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/e5f6d86fb96da3e762b572554afa7b2a/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/essairic/.gradle/caches/transforms-4/0608472d2c70cba93b5285bb708cf3bb/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/d76f0d2231d15ca7dba9d121b8bb95d3/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/essairic/.gradle/caches/transforms-4/f283224e560a70dafb5c3b0a186e0990/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/essairic/.gradle/caches/transforms-4/14fe45d0ead0402bd5bd9855f9622508/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/essairic/.gradle/caches/transforms-4/47641c8b1e7e6e51688531aeb923c522/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /home/essairic/.gradle/caches/transforms-4/82dae71b2b47d2ad4bfbc20ece98759e/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /home/essairic/.gradle/caches/transforms-4/8a675093b9bf35175ef52c60cd57784d/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/505f3e9a7afd491935a202f10706c009/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.2] /home/essairic/.gradle/caches/transforms-4/bce707e9f67049518049e56f6dc7a3af/transformed/lifecycle-viewmodel-2.9.2/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/83e346e2d2a3dbb10397498f6bd2beb1/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.2] /home/essairic/.gradle/caches/transforms-4/328f1881b3a0afb04487827031908fb3/transformed/lifecycle-livedata-core-2.9.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.2] /home/essairic/.gradle/caches/transforms-4/fcc22d7b80bc790e502b6b1101659c0c/transformed/lifecycle-service-2.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.2] /home/essairic/.gradle/caches/transforms-4/f48f95b9977f98d71258043cd7f27081/transformed/lifecycle-livedata-2.9.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/d4fd15dd86a433e3d97ba7dc6bb8d096/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.2] /home/essairic/.gradle/caches/transforms-4/e81d63a1b3ea862d447ba16a659977f2/transformed/lifecycle-livedata-core-ktx-2.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.2] /home/essairic/.gradle/caches/transforms-4/f88e571556f43d2f2e089d60a615b706/transformed/lifecycle-viewmodel-ktx-2.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/981bb0edb2d10cd14e48f568ab2bd687/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.core:core-ktx:1.15.0] /home/essairic/.gradle/caches/transforms-4/e282bf83d39e28460a08eba7354584e3/transformed/core-ktx-1.15.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/essairic/.gradle/caches/transforms-4/0a4d7b230a7a543f274d001f46738a31/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
-MERGED from [androidx.cardview:cardview:1.0.0] /home/essairic/.gradle/caches/transforms-4/630807c3b37bcd9125fb2d65ab1d156e/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.interpolator:interpolator:1.0.0] /home/essairic/.gradle/caches/transforms-4/ddfc91bba2072dbf9486208fe2fad335/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /home/essairic/.gradle/caches/transforms-4/0b92c267dee758123c7353e068194718/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/essairic/.gradle/caches/transforms-4/ff2d085dbfcfd2e64638da29b38ea5ee/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/essairic/.gradle/caches/transforms-4/b781b8df9f21e5400438127ea96c0543/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/essairic/.gradle/caches/transforms-4/7c3240a6251a980bd011c75c3c8b3cfe/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/essairic/.gradle/caches/transforms-4/bbb13e6d3c08d4a072dfffaf8569d6b5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.2.0] /home/essairic/.gradle/caches/transforms-4/d944505b78994c899581571c1cdce36f/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /home/essairic/.gradle/caches/transforms-4/9604a0737e24c0a5ef46e974035585b5/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/essairic/.gradle/caches/transforms-4/f761eaf28c55c7b63314851ea049d143/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/essairic/.gradle/caches/transforms-4/9d95e236084927a85dbb1d921adb1eb5/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.PhilJay:MPAndroidChart:v3.1.0] /home/essairic/.gradle/caches/transforms-4/86e70fe4ab5237db324793732032b407/transformed/MPAndroidChart-v3.1.0/AndroidManifest.xml:2:1-20:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/essairic/.gradle/caches/transforms-4/0a4d7b230a7a543f274d001f46738a31/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/essairic/.gradle/caches/transforms-4/630807c3b37bcd9125fb2d65ab1d156e/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/essairic/.gradle/caches/transforms-4/2253963964487c94ca5be60381aca695/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/essairic/.gradle/caches/transforms-4/ddfc91bba2072dbf9486208fe2fad335/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.documentfile:documentfile:1.0.0] /home/essairic/.gradle/caches/transforms-4/8c0cf3c5962a7ac8353a28e7d9b8ee3b/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/essairic/.gradle/caches/transforms-4/2340b6037736590a4a6db4e44ef971f7/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.print:print:1.0.0] /home/essairic/.gradle/caches/transforms-4/a3c0876ce6c2d0a3889caa4a58cf7a80/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/essairic/.gradle/caches/transforms-4/2253963964487c94ca5be60381aca695/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/essairic/.gradle/caches/transforms-4/7c3240a6251a980bd011c75c3c8b3cfe/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.dagger:dagger-lint-aar:2.52] /home/essairic/.gradle/caches/transforms-4/2588dbf3d88bc58c9706096f78d0eaa0/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:16:1-19:12
 	package
 		INJECTED from /home/essairic/Documents/HealthifyMe/Health2/app/src/main/AndroidManifest.xml
@@ -80,16 +90,20 @@ MERGED from [com.google.android.material:material:1.12.0] /home/essairic/.gradle
 MERGED from [com.google.android.material:material:1.12.0] /home/essairic/.gradle/caches/transforms-4/6675f7e06740f29fdb04508c062d4a22/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/essairic/.gradle/caches/transforms-4/295c9e15b582124c971612c997335701/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/essairic/.gradle/caches/transforms-4/295c9e15b582124c971612c997335701/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:28:5-143:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
 MERGED from [androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
 MERGED from [androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
 MERGED from [androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/essairic/.gradle/caches/transforms-4/bbb13e6d3c08d4a072dfffaf8569d6b5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/essairic/.gradle/caches/transforms-4/bbb13e6d3c08d4a072dfffaf8569d6b5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/essairic/.gradle/caches/transforms-4/f761eaf28c55c7b63314851ea049d143/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
@@ -148,6 +162,10 @@ MERGED from [androidx.activity:activity:1.9.3] /home/essairic/.gradle/caches/tra
 MERGED from [androidx.activity:activity:1.9.3] /home/essairic/.gradle/caches/transforms-4/5df5a2d7a82b2f59221653abdcafb7b4/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
 MERGED from [androidx.activity:activity-ktx:1.9.3] /home/essairic/.gradle/caches/transforms-4/4ce06ac8e7042d974d826e57de14a0c1/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
 MERGED from [androidx.activity:activity-ktx:1.9.3] /home/essairic/.gradle/caches/transforms-4/4ce06ac8e7042d974d826e57de14a0c1/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.5] /home/essairic/.gradle/caches/transforms-4/a86562a627172dec29a8827ca0b39d12/transformed/work-runtime-ktx-2.10.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.5] /home/essairic/.gradle/caches/transforms-4/a86562a627172dec29a8827ca0b39d12/transformed/work-runtime-ktx-2.10.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:21:5-44
 MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/essairic/.gradle/caches/transforms-4/9de1054f014179f3a4240b9586b77880/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/essairic/.gradle/caches/transforms-4/9de1054f014179f3a4240b9586b77880/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
@@ -180,78 +198,320 @@ MERGED from [androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms
 MERGED from [androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/essairic/.gradle/caches/transforms-4/6c0f1d02a0de91e7b4a16fcac4472336/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/essairic/.gradle/caches/transforms-4/6c0f1d02a0de91e7b4a16fcac4472336/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/essairic/.gradle/caches/transforms-4/681e026ab49a2daba10cda8356b10f78/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/essairic/.gradle/caches/transforms-4/681e026ab49a2daba10cda8356b10f78/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /home/essairic/.gradle/caches/transforms-4/1010c5a17dbb9f1ca7c21eb96e15ceae/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /home/essairic/.gradle/caches/transforms-4/1010c5a17dbb9f1ca7c21eb96e15ceae/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/essairic/.gradle/caches/transforms-4/ec7b7c9e6ef8c39985122e31d64cd5c5/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/essairic/.gradle/caches/transforms-4/ec7b7c9e6ef8c39985122e31d64cd5c5/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/2202eedf05cfbffe87ecf3fca5647328/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/2202eedf05cfbffe87ecf3fca5647328/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/essairic/.gradle/caches/transforms-4/2ee8e2f41aef3a09d2d76e7d299eca12/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/essairic/.gradle/caches/transforms-4/2ee8e2f41aef3a09d2d76e7d299eca12/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/e5f6d86fb96da3e762b572554afa7b2a/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/e5f6d86fb96da3e762b572554afa7b2a/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/essairic/.gradle/caches/transforms-4/0608472d2c70cba93b5285bb708cf3bb/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/essairic/.gradle/caches/transforms-4/0608472d2c70cba93b5285bb708cf3bb/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/d76f0d2231d15ca7dba9d121b8bb95d3/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/essairic/.gradle/caches/transforms-4/d76f0d2231d15ca7dba9d121b8bb95d3/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/essairic/.gradle/caches/transforms-4/f283224e560a70dafb5c3b0a186e0990/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/essairic/.gradle/caches/transforms-4/f283224e560a70dafb5c3b0a186e0990/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/essairic/.gradle/caches/transforms-4/14fe45d0ead0402bd5bd9855f9622508/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/essairic/.gradle/caches/transforms-4/14fe45d0ead0402bd5bd9855f9622508/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/essairic/.gradle/caches/transforms-4/47641c8b1e7e6e51688531aeb923c522/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/essairic/.gradle/caches/transforms-4/47641c8b1e7e6e51688531aeb923c522/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /home/essairic/.gradle/caches/transforms-4/82dae71b2b47d2ad4bfbc20ece98759e/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /home/essairic/.gradle/caches/transforms-4/82dae71b2b47d2ad4bfbc20ece98759e/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /home/essairic/.gradle/caches/transforms-4/8a675093b9bf35175ef52c60cd57784d/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /home/essairic/.gradle/caches/transforms-4/8a675093b9bf35175ef52c60cd57784d/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/505f3e9a7afd491935a202f10706c009/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/505f3e9a7afd491935a202f10706c009/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.2] /home/essairic/.gradle/caches/transforms-4/bce707e9f67049518049e56f6dc7a3af/transformed/lifecycle-viewmodel-2.9.2/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.2] /home/essairic/.gradle/caches/transforms-4/bce707e9f67049518049e56f6dc7a3af/transformed/lifecycle-viewmodel-2.9.2/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/83e346e2d2a3dbb10397498f6bd2beb1/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/83e346e2d2a3dbb10397498f6bd2beb1/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.2] /home/essairic/.gradle/caches/transforms-4/328f1881b3a0afb04487827031908fb3/transformed/lifecycle-livedata-core-2.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.2] /home/essairic/.gradle/caches/transforms-4/328f1881b3a0afb04487827031908fb3/transformed/lifecycle-livedata-core-2.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.2] /home/essairic/.gradle/caches/transforms-4/fcc22d7b80bc790e502b6b1101659c0c/transformed/lifecycle-service-2.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.2] /home/essairic/.gradle/caches/transforms-4/fcc22d7b80bc790e502b6b1101659c0c/transformed/lifecycle-service-2.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.2] /home/essairic/.gradle/caches/transforms-4/f48f95b9977f98d71258043cd7f27081/transformed/lifecycle-livedata-2.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.2] /home/essairic/.gradle/caches/transforms-4/f48f95b9977f98d71258043cd7f27081/transformed/lifecycle-livedata-2.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/d4fd15dd86a433e3d97ba7dc6bb8d096/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/d4fd15dd86a433e3d97ba7dc6bb8d096/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.2] /home/essairic/.gradle/caches/transforms-4/e81d63a1b3ea862d447ba16a659977f2/transformed/lifecycle-livedata-core-ktx-2.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.2] /home/essairic/.gradle/caches/transforms-4/e81d63a1b3ea862d447ba16a659977f2/transformed/lifecycle-livedata-core-ktx-2.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.2] /home/essairic/.gradle/caches/transforms-4/f88e571556f43d2f2e089d60a615b706/transformed/lifecycle-viewmodel-ktx-2.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.2] /home/essairic/.gradle/caches/transforms-4/f88e571556f43d2f2e089d60a615b706/transformed/lifecycle-viewmodel-ktx-2.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/981bb0edb2d10cd14e48f568ab2bd687/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.2] /home/essairic/.gradle/caches/transforms-4/981bb0edb2d10cd14e48f568ab2bd687/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.core:core-ktx:1.15.0] /home/essairic/.gradle/caches/transforms-4/e282bf83d39e28460a08eba7354584e3/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.core:core-ktx:1.15.0] /home/essairic/.gradle/caches/transforms-4/e282bf83d39e28460a08eba7354584e3/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/essairic/.gradle/caches/transforms-4/0a4d7b230a7a543f274d001f46738a31/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/essairic/.gradle/caches/transforms-4/0a4d7b230a7a543f274d001f46738a31/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] /home/essairic/.gradle/caches/transforms-4/630807c3b37bcd9125fb2d65ab1d156e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] /home/essairic/.gradle/caches/transforms-4/630807c3b37bcd9125fb2d65ab1d156e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.interpolator:interpolator:1.0.0] /home/essairic/.gradle/caches/transforms-4/ddfc91bba2072dbf9486208fe2fad335/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.interpolator:interpolator:1.0.0] /home/essairic/.gradle/caches/transforms-4/ddfc91bba2072dbf9486208fe2fad335/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/essairic/.gradle/caches/transforms-4/0b92c267dee758123c7353e068194718/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/essairic/.gradle/caches/transforms-4/0b92c267dee758123c7353e068194718/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/essairic/.gradle/caches/transforms-4/ff2d085dbfcfd2e64638da29b38ea5ee/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/essairic/.gradle/caches/transforms-4/ff2d085dbfcfd2e64638da29b38ea5ee/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/essairic/.gradle/caches/transforms-4/b781b8df9f21e5400438127ea96c0543/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/essairic/.gradle/caches/transforms-4/b781b8df9f21e5400438127ea96c0543/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/essairic/.gradle/caches/transforms-4/7c3240a6251a980bd011c75c3c8b3cfe/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/essairic/.gradle/caches/transforms-4/7c3240a6251a980bd011c75c3c8b3cfe/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/essairic/.gradle/caches/transforms-4/bbb13e6d3c08d4a072dfffaf8569d6b5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/essairic/.gradle/caches/transforms-4/bbb13e6d3c08d4a072dfffaf8569d6b5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.tracing:tracing:1.2.0] /home/essairic/.gradle/caches/transforms-4/d944505b78994c899581571c1cdce36f/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.tracing:tracing:1.2.0] /home/essairic/.gradle/caches/transforms-4/d944505b78994c899581571c1cdce36f/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /home/essairic/.gradle/caches/transforms-4/9604a0737e24c0a5ef46e974035585b5/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /home/essairic/.gradle/caches/transforms-4/9604a0737e24c0a5ef46e974035585b5/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/essairic/.gradle/caches/transforms-4/f761eaf28c55c7b63314851ea049d143/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/essairic/.gradle/caches/transforms-4/f761eaf28c55c7b63314851ea049d143/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/essairic/.gradle/caches/transforms-4/9d95e236084927a85dbb1d921adb1eb5/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/essairic/.gradle/caches/transforms-4/9d95e236084927a85dbb1d921adb1eb5/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.github.PhilJay:MPAndroidChart:v3.1.0] /home/essairic/.gradle/caches/transforms-4/86e70fe4ab5237db324793732032b407/transformed/MPAndroidChart-v3.1.0/AndroidManifest.xml:16:5-18:41
+MERGED from [com.github.PhilJay:MPAndroidChart:v3.1.0] /home/essairic/.gradle/caches/transforms-4/86e70fe4ab5237db324793732032b407/transformed/MPAndroidChart-v3.1.0/AndroidManifest.xml:16:5-18:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/essairic/.gradle/caches/transforms-4/0a4d7b230a7a543f274d001f46738a31/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/essairic/.gradle/caches/transforms-4/0a4d7b230a7a543f274d001f46738a31/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/essairic/.gradle/caches/transforms-4/630807c3b37bcd9125fb2d65ab1d156e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/essairic/.gradle/caches/transforms-4/630807c3b37bcd9125fb2d65ab1d156e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/essairic/.gradle/caches/transforms-4/2253963964487c94ca5be60381aca695/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/essairic/.gradle/caches/transforms-4/2253963964487c94ca5be60381aca695/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/essairic/.gradle/caches/transforms-4/ddfc91bba2072dbf9486208fe2fad335/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/essairic/.gradle/caches/transforms-4/ddfc91bba2072dbf9486208fe2fad335/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.documentfile:documentfile:1.0.0] /home/essairic/.gradle/caches/transforms-4/8c0cf3c5962a7ac8353a28e7d9b8ee3b/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.documentfile:documentfile:1.0.0] /home/essairic/.gradle/caches/transforms-4/8c0cf3c5962a7ac8353a28e7d9b8ee3b/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/essairic/.gradle/caches/transforms-4/2340b6037736590a4a6db4e44ef971f7/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/essairic/.gradle/caches/transforms-4/2340b6037736590a4a6db4e44ef971f7/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.print:print:1.0.0] /home/essairic/.gradle/caches/transforms-4/a3c0876ce6c2d0a3889caa4a58cf7a80/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.print:print:1.0.0] /home/essairic/.gradle/caches/transforms-4/a3c0876ce6c2d0a3889caa4a58cf7a80/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/essairic/.gradle/caches/transforms-4/2253963964487c94ca5be60381aca695/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/essairic/.gradle/caches/transforms-4/2253963964487c94ca5be60381aca695/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/essairic/.gradle/caches/transforms-4/7c3240a6251a980bd011c75c3c8b3cfe/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/essairic/.gradle/caches/transforms-4/7c3240a6251a980bd011c75c3c8b3cfe/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
 MERGED from [com.google.dagger:dagger-lint-aar:2.52] /home/essairic/.gradle/caches/transforms-4/2588dbf3d88bc58c9706096f78d0eaa0/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:18:3-42
 MERGED from [com.google.dagger:dagger-lint-aar:2.52] /home/essairic/.gradle/caches/transforms-4/2588dbf3d88bc58c9706096f78d0eaa0/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:18:3-42
 	android:targetSdkVersion
 		INJECTED from /home/essairic/Documents/HealthifyMe/Health2/app/src/main/AndroidManifest.xml
 	android:minSdkVersion
 		INJECTED from /home/essairic/Documents/HealthifyMe/Health2/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:23:22-65
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:24:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:25:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:26:22-74
 provider#androidx.startup.InitializationProvider
-ADDED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/essairic/.gradle/caches/transforms-4/bbb13e6d3c08d4a072dfffaf8569d6b5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/essairic/.gradle/caches/transforms-4/bbb13e6d3c08d4a072dfffaf8569d6b5/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
 	tools:node
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:33:13-31
 	android:authorities
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:31:13-68
 	android:exported
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:32:13-37
 	android:name
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:30:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:140:25-85
 meta-data#androidx.emoji2.text.EmojiCompatInitializer
 ADDED from [androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
 	android:value
@@ -291,50 +551,60 @@ ADDED from [androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-
 	android:name
 		ADDED from [androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
 meta-data#androidx.lifecycle.ProcessLifecycleInitializer
-ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/essairic/.gradle/caches/transforms-4/0206c1889f27f73e6a5d3991ef52615f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
-meta-data#androidx.profileinstaller.ProfileInstallerInitializer
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
-	android:value
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
-	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
-receiver#androidx.profileinstaller.ProfileInstallReceiver
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
-	android:enabled
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
 	android:exported
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
-	android:permission
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
 	android:directBootAware
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
 intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
 action#androidx.profileinstaller.action.INSTALL_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
 intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
 action#androidx.profileinstaller.action.SKIP_FILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
 intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
 action#androidx.profileinstaller.action.SAVE_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
 intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
 action#androidx.profileinstaller.action.BENCHMARK_OPERATION
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/essairic/.gradle/caches/transforms-4/8ca3b311bc70dbf77f4625275aaa8314/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

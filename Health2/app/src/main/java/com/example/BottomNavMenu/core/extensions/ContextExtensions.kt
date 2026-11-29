@@ -1,4 +1,4 @@
-package com.example.health2.core.extensions
+package com.example.BottomNavMenu.core.extensions
 
 import android.content.Context
 import android.widget.Toast

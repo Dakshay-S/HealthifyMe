@@ -1,4 +1,4 @@
-package com.example.health2.core.extensions
+package com.example.BottomNavMenu.core.extensions
 
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.catch

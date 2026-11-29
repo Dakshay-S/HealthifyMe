@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.health2.app-release-57:/xml_network_security_config.xml.flat",
+        "source": "com.example.health2.app-main-58:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.example.health2.app-release-57:/navigation_nav_graph.xml.flat",
+        "source": "com.example.health2.app-main-58:/navigation/nav_graph.xml"
+    }
+]

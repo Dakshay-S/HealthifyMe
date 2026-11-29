@@ -1,5 +1,12 @@
 package com.example.BottomNavMenu.core.di
 
+
+import com.example.BottomNavMenu.data.repository.ExerciseRepositoryImpl
+import com.example.BottomNavMenu.data.repository.SuggestionRepositoryImpl
+import com.example.BottomNavMenu.data.repository.UserStatsRepositoryImpl
+import com.example.BottomNavMenu.domain.repository.ExerciseRepository
+import com.example.BottomNavMenu.domain.repository.SuggestionRepository
+import com.example.BottomNavMenu.data.repository.UserStatsRepository
 import com.example.BottomNavMenu.domain.repository.UserRepository
 import com.example.BottomNavMenu.domain.repository.StepsRepository
 import com.example.BottomNavMenu.domain.repository.WeightRepository

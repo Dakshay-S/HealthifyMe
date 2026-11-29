@@ -2,7 +2,7 @@ package com.example.BottomNavMenu.core.di
 
 import android.content.Context
 import androidx.room.Room
-import com.example.BottomNavMenu.data.local.database.HealthDatabase
+import com.example.BottomNavMenu.core.database.HealthDatabase
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

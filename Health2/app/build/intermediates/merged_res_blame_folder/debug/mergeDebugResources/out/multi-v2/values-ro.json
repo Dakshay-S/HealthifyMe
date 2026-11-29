@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.health2.app-mergeDebugResources-47:/values-ro/values-ro.xml",
+            "outputFile": "com.example.health2.app-mergeDebugResources-55:/values-ro/values-ro.xml",
             "map": [
                 {
                     "source": "/home/essairic/.gradle/caches/transforms-4/6675f7e06740f29fdb04508c062d4a22/transformed/material-1.12.0/res/values-ro/values-ro.xml",

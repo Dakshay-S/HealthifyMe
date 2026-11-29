@@ -1,4 +1,4 @@
-package com.example.health2.core.extensions
+package com.example.BottomNavMenu.core.extensions
 
 import java.text.SimpleDateFormat
 import java.util.Date
