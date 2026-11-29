@@ -1,4 +1,4 @@
-package com.example.health2.domain.usecase
+package com.example.BottomNavMenu.domain.usecase
 
 /**
  * UseCase permettant de suivre un objectif de prise de poids.

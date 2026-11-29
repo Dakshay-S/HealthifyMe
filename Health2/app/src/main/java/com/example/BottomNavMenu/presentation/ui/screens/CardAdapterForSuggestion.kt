@@ -1,5 +1,5 @@
 
-package com.example.health2.presentation.ui.adapters
+package com.example.BottomNavMenu.presentation.ui.adapters
 
 import android.graphics.Color
 import android.view.Gravity

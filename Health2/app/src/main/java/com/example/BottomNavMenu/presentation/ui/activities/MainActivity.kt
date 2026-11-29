@@ -1,4 +1,4 @@
-package com.example.health2.presentation.ui.activities
+package com.example.BottomNavMenu.presentation.ui.activities
 
 import android.app.Activity 
 import android.content.Intent 

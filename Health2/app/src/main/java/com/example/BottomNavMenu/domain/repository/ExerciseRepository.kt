@@ -1,6 +1,6 @@
-package com.example.health2.domain.repository
+package com.example.BottomNavMenu.domain.repository
 
-import com.example.health2.data.remote.dto.ExerciseDto
+import com.example.BottomNavMenu.data.remote.dto.ExerciseDto
 
 /**
  * Contrat métier pour la gestion des exercices.

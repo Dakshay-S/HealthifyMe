@@ -1,4 +1,4 @@
-package com.example.health2.core.preferences
+package com.example.BottomNavMenu.core.preferences
 
 import android.content.Context
 import androidx.datastore.core.DataStore

@@ -1,11 +1,11 @@
-package com.example.health2.data.local.db
+package com.example.BottomNavMenu.data.local.db
 
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
-import com.example.health2.data.local.db.dao.UserStatsDao
-import com.example.health2.data.local.db.entity.UserStatsEntity
+import com.example.BottomNavMenu.data.local.db.dao.UserStatsDao
+import com.example.BottomNavMenu.data.local.db.entity.UserStatsEntity
 
 /**
  * Base de données locale Room de l'application Health2.

@@ -1,6 +1,6 @@
 package com.example.BottomNavMenu.di
 
-import com.example.health2.core.dispatcher.AppDispatchers 
+import com.example.BottomNavMenu.core.dispatcher.AppDispatchers 
 import dagger.Module import dagger.Provides 
 import dagger.hilt.InstallIn 
 import dagger.hilt.components.SingletonComponent 

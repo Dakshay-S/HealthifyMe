@@ -1,4 +1,4 @@
-package com.example.health2.data.local.db.dao
+package com.example.BottomNavMenu.data.local.db.dao
 
 import androidx.room.Dao
 import androidx.room.Delete

@@ -1,4 +1,4 @@
-package com.example.health2.domain.usecase
+package com.example.BottomNavMenu.domain.usecase
 
 /**
  * UseCase permettant d'analyser la durée du sommeil.

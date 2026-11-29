@@ -1,4 +1,4 @@
-package com.example.health2.domain.exercise
+package com.example.BottomNavMenu.domain.exercise
 
 /**
  * Modèle métier représentant un exercice des jambes.

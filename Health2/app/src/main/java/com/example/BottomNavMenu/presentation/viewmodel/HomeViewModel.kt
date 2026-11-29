@@ -1,9 +1,9 @@
-package com.example.health2.presentation.ui.viewmodel
+package com.example.BottomNavMenu.presentation.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.health2.data.remote.dto.UserStatsDto
-import com.example.health2.domain.usecase.GetStepsUseCase
+import com.example.BottomNavMenu.data.remote.dto.UserStatsDto
+import com.example.BottomNavMenu.domain.usecase.GetStepsUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow

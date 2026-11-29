@@ -1,4 +1,4 @@
-package com.example.health2.core.utils
+package com.example.BottomNavMenu.core.utils
 
 /**
  * Représente les différents états d'une opération.

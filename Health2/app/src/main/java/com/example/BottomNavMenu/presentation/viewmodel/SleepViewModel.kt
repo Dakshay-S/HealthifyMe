@@ -1,8 +1,8 @@
 
-package com.example.health2.presentation.ui.viewmodel
+package com.example.BottomNavMenu.presentation.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
-import com.example.health2.domain.usecase.CalculateSleepUseCase
+import com.example.BottomNavMenu.domain.usecase.CalculateSleepUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow

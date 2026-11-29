@@ -1,4 +1,4 @@
-package com.example.health2.core.utils
+package com.example.BottomNavMenu.core.utils
 
 import java.text.SimpleDateFormat
 import java.util.Locale

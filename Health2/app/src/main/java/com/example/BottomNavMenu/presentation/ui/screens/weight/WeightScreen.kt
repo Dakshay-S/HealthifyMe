@@ -1,4 +1,4 @@
-package com.example.health2.presentation.ui.screens.weight
+package com.example.BottomNavMenu.presentation.ui.screens.weight
 
 import android.graphics.Color
 import android.graphics.Typeface
@@ -17,7 +17,7 @@ import androidx.fragment.app.viewModels
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
-import com.example.health2.presentation.ui.viewmodel.WeightViewModel
+import com.example.BottomNavMenu.presentation.ui.viewmodel.WeightViewModel
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.launch
 import java.util.Locale

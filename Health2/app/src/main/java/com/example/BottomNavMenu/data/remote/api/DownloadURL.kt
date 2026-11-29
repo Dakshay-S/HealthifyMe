@@ -1,4 +1,4 @@
-package com.example.health2.data.remote.api
+package com.example.BottomNavMenu.data.remote.api
 
 import android.net.Uri
 

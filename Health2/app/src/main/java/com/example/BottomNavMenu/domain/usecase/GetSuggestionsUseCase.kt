@@ -1,7 +1,7 @@
-package com.example.health2.domain.usecase
+package com.example.BottomNavMenu.domain.usecase
 
-import com.example.health2.domain.repository.SuggestionRepository
-import com.example.health2.data.remote.dto.SuggestionDto
+import com.example.BottomNavMenu.domain.repository.SuggestionRepository
+import com.example.BottomNavMenu.data.remote.dto.SuggestionDto
 
 /**
  * UseCase permettant de récupérer les suggestions

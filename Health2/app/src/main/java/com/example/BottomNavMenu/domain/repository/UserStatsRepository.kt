@@ -1,6 +1,6 @@
 package com.example.BottomNavMenu.domain.repository
 
-import com.example.health2.data.remote.dto.UserStatsDto
+import com.example.BottomNavMenu.data.remote.dto.UserStatsDto
 
 /**
  * Contrat métier pour la gestion des statistiques de santé d'un utilisateur.

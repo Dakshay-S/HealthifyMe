@@ -1,7 +1,7 @@
-package com.example.health2.domain.usecase
+package com.example.BottomNavMenu.domain.usecase
 
-import com.example.health2.domain.repository.UserStatsRepository
-import com.example.health2.data.remote.dto.UserStatsDto
+import com.example.BottomNavMenu.domain.repository.UserStatsRepository
+import com.example.BottomNavMenu.data.remote.dto.UserStatsDto
 
 /**
  * UseCase permettant de récupérer les statistiques

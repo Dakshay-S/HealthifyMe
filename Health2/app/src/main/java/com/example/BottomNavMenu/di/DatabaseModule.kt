@@ -2,9 +2,9 @@ package com.example.BottomNavMenu.di
 
 import android.content.Context 
 import androidx.room.Room 
-import com.example.health2.core.utils.Constants 
-import com.example.health2.data.local.db.AppDatabase 
-import com.example.health2.data.local.db.dao.UserStatsDao 
+import com.example.BottomNavMenu.core.utils.Constants 
+import com.example.BottomNavMenu.data.local.db.AppDatabase 
+import com.example.BottomNavMenu.data.local.db.dao.UserStatsDao 
 import dagger.Module import dagger.Provides 
 import dagger.hilt.InstallIn 
 import dagger.hilt.android.qualifiers.ApplicationContext 

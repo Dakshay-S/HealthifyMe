@@ -1,4 +1,4 @@
-package com.example.health2.presentation.ui.fragments
+package com.example.BottomNavMenu.presentation.ui.fragments
 
 import android.graphics.Color
 import android.os.Bundle

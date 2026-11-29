@@ -1,11 +1,11 @@
 package com.example.BottomNavMenu.di
 
-import com.example.health2.data.repository.ExerciseRepository 
-import com.example.health2.data.repository.ExerciseRepositoryImpl 
-import com.example.health2.data.repository.SuggestionRepository 
-import com.example.health2.data.repository.SuggestionRepositoryImpl 
-import com.example.health2.data.repository.UserStatsRepository 
-import com.example.health2.data.repository.UserStatsRepositoryImpl 
+import com.example.BottomNavMenu.data.repository.ExerciseRepository 
+import com.example.BottomNavMenu.data.repository.ExerciseRepositoryImpl 
+import com.example.BottomNavMenu.data.repository.SuggestionRepository 
+import com.example.BottomNavMenu.data.repository.SuggestionRepositoryImpl 
+import com.example.BottomNavMenu.data.repository.UserStatsRepository 
+import com.example.BottomNavMenu.data.repository.UserStatsRepositoryImpl 
 import dagger.Binds 
 import dagger.Module 
 import dagger.hilt.InstallIn 

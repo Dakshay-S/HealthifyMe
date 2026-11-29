@@ -1,4 +1,4 @@
-package com.example.health2.core.dispatcher
+package com.example.BottomNavMenu.core.dispatcher
 
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers

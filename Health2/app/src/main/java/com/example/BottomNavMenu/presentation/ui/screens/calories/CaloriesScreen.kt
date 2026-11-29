@@ -1,5 +1,4 @@
-
-package com.example.health2.presentation.ui.screens.calories
+package com.example.BottomNavMenu.presentation.ui.screens.calories
 
 import android.graphics.Color
 import android.os.Bundle

@@ -1,4 +1,4 @@
-package com.example.health2.data.local.db.entity
+package com.example.BottomNavMenu.data.local.db.entity
 
 import androidx.room.Entity import androidx.room.Index import androidx.room.PrimaryKey
 

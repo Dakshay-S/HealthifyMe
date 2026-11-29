@@ -1,10 +1,10 @@
-package com.example.health2.data.remote.api
+package com.example.BottomNavMenu.data.remote.api
 
-import com.example.health2.data.remote.dto.ExerciseDto
-import com.example.health2.data.remote.dto.SuggestionDto
-import com.example.health2.data.remote.dto.UserStatsDto
-import com.example.health2.data.remote.response.ApiResponse
-import com.example.health2.data.remote.response.GetNearbyPlacesData
+import com.example.BottomNavMenu.data.remote.dto.ExerciseDto
+import com.example.BottomNavMenu.data.remote.dto.SuggestionDto
+import com.example.BottomNavMenu.data.remote.dto.UserStatsDto
+import com.example.BottomNavMenu.data.remote.response.ApiResponse
+import com.example.BottomNavMenu.data.remote.response.GetNearbyPlacesData
 import retrofit2.http.GET
 import retrofit2.http.Path
 import retrofit2.http.Query

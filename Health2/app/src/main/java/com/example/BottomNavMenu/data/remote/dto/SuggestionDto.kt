@@ -1,4 +1,4 @@
-package com.example.health2.data.remote.dto
+package com.example.BottomNavMenu.data.remote.dto
 
 import com.google.gson.annotations.SerializedName
 
