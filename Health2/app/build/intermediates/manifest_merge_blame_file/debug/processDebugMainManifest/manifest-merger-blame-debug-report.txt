@@ -1,0 +1,324 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.health2"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.WAKE_LOCK" />
+11-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:23:5-68
+11-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:23:22-65
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:24:5-79
+12-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:24:22-76
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:25:5-81
+13-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:25:22-78
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+14-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:26:5-77
+14-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:26:22-74
+15
+16    <permission
+16-->[androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+17        android:name="com.example.health2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.example.health2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->/home/essairic/Documents/HealthifyMe/Health2/app/src/main/AndroidManifest.xml:5:5-11:19
+23        android:allowBackup="true"
+23-->/home/essairic/Documents/HealthifyMe/Health2/app/src/main/AndroidManifest.xml:6:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.15.0] /home/essairic/.gradle/caches/transforms-4/2518e3178a4bfcfcfab522100002e829/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:label="Health2"
+27-->/home/essairic/Documents/HealthifyMe/Health2/app/src/main/AndroidManifest.xml:7:9-32
+28        android:supportsRtl="true"
+28-->/home/essairic/Documents/HealthifyMe/Health2/app/src/main/AndroidManifest.xml:8:9-35
+29        android:theme="@style/Theme.AppCompat.Light.NoActionBar" >
+29-->/home/essairic/Documents/HealthifyMe/Health2/app/src/main/AndroidManifest.xml:9:9-65
+30        <provider
+30-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:29:9-37:20
+31            android:name="androidx.startup.InitializationProvider"
+31-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:30:13-67
+32            android:authorities="com.example.health2.androidx-startup"
+32-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:31:13-68
+33            android:exported="false" >
+33-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:32:13-37
+34            <meta-data
+34-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:34:13-36:52
+35                android:name="androidx.work.WorkManagerInitializer"
+35-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:35:17-68
+36                android:value="androidx.startup" />
+36-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:36:17-49
+37            <meta-data
+37-->[androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+38                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+38-->[androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+39                android:value="androidx.startup" />
+39-->[androidx.emoji2:emoji2:1.3.0] /home/essairic/.gradle/caches/transforms-4/982277372ac559c619f74e379a29368b/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+40            <meta-data
+40-->[androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:29:13-31:52
+41                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+41-->[androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:30:17-78
+42                android:value="androidx.startup" />
+42-->[androidx.lifecycle:lifecycle-process:2.9.2] /home/essairic/.gradle/caches/transforms-4/a2785e632d912b7f64a04b990d9f9309/transformed/lifecycle-process-2.9.2/AndroidManifest.xml:31:17-49
+43            <meta-data
+43-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+44                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+44-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+45                android:value="androidx.startup" />
+45-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+46        </provider>
+47
+48        <service
+48-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:39:9-45:35
+49            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+49-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:40:13-88
+50            android:directBootAware="false"
+50-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:41:13-44
+51            android:enabled="@bool/enable_system_alarm_service_default"
+51-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:42:13-72
+52            android:exported="false" />
+52-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:43:13-37
+53        <service
+53-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:46:9-52:35
+54            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+54-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:47:13-84
+55            android:directBootAware="false"
+55-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:48:13-44
+56            android:enabled="@bool/enable_system_job_service_default"
+56-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:49:13-70
+57            android:exported="true"
+57-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:50:13-36
+58            android:permission="android.permission.BIND_JOB_SERVICE" />
+58-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:51:13-69
+59        <service
+59-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:53:9-59:35
+60            android:name="androidx.work.impl.foreground.SystemForegroundService"
+60-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:54:13-81
+61            android:directBootAware="false"
+61-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:55:13-44
+62            android:enabled="@bool/enable_system_foreground_service_default"
+62-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:56:13-77
+63            android:exported="false" />
+63-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:57:13-37
+64
+65        <receiver
+65-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:61:9-66:35
+66            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+66-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:62:13-88
+67            android:directBootAware="false"
+67-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:63:13-44
+68            android:enabled="true"
+68-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:64:13-35
+69            android:exported="false" />
+69-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:65:13-37
+70        <receiver
+70-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:67:9-77:20
+71            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+71-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:68:13-106
+72            android:directBootAware="false"
+72-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:69:13-44
+73            android:enabled="false"
+73-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:70:13-36
+74            android:exported="false" >
+74-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:71:13-37
+75            <intent-filter>
+75-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:73:13-76:29
+76                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+76-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:74:17-87
+76-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:74:25-84
+77                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+77-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:75:17-90
+77-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:75:25-87
+78            </intent-filter>
+79        </receiver>
+80        <receiver
+80-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:78:9-88:20
+81            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+81-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:79:13-104
+82            android:directBootAware="false"
+82-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:80:13-44
+83            android:enabled="false"
+83-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:81:13-36
+84            android:exported="false" >
+84-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:82:13-37
+85            <intent-filter>
+85-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:84:13-87:29
+86                <action android:name="android.intent.action.BATTERY_OKAY" />
+86-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:85:17-77
+86-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:85:25-74
+87                <action android:name="android.intent.action.BATTERY_LOW" />
+87-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:86:17-76
+87-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:86:25-73
+88            </intent-filter>
+89        </receiver>
+90        <receiver
+90-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:89:9-99:20
+91            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+91-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:90:13-104
+92            android:directBootAware="false"
+92-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:91:13-44
+93            android:enabled="false"
+93-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:92:13-36
+94            android:exported="false" >
+94-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:93:13-37
+95            <intent-filter>
+95-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:95:13-98:29
+96                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+96-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:96:17-83
+96-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:96:25-80
+97                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+97-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:97:17-82
+97-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:97:25-79
+98            </intent-filter>
+99        </receiver>
+100        <receiver
+100-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:100:9-109:20
+101            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+101-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:101:13-103
+102            android:directBootAware="false"
+102-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:102:13-44
+103            android:enabled="false"
+103-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:103:13-36
+104            android:exported="false" >
+104-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:104:13-37
+105            <intent-filter>
+105-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:106:13-108:29
+106                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+106-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:107:17-79
+106-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:107:25-76
+107            </intent-filter>
+108        </receiver>
+109        <receiver
+109-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:110:9-121:20
+110            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+110-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:111:13-88
+111            android:directBootAware="false"
+111-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:112:13-44
+112            android:enabled="false"
+112-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:113:13-36
+113            android:exported="false" >
+113-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:114:13-37
+114            <intent-filter>
+114-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:116:13-120:29
+115                <action android:name="android.intent.action.BOOT_COMPLETED" />
+115-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:117:17-79
+115-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:117:25-76
+116                <action android:name="android.intent.action.TIME_SET" />
+116-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:118:17-73
+116-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:118:25-70
+117                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+117-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:119:17-81
+117-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:119:25-78
+118            </intent-filter>
+119        </receiver>
+120        <receiver
+120-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:122:9-131:20
+121            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+121-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:123:13-99
+122            android:directBootAware="false"
+122-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:124:13-44
+123            android:enabled="@bool/enable_system_alarm_service_default"
+123-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:125:13-72
+124            android:exported="false" >
+124-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:126:13-37
+125            <intent-filter>
+125-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:128:13-130:29
+126                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+126-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:129:17-98
+126-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:129:25-95
+127            </intent-filter>
+128        </receiver>
+129        <receiver
+129-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:132:9-142:20
+130            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+130-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:133:13-78
+131            android:directBootAware="false"
+131-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:134:13-44
+132            android:enabled="true"
+132-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:135:13-35
+133            android:exported="true"
+133-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:136:13-36
+134            android:permission="android.permission.DUMP" >
+134-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:137:13-57
+135            <intent-filter>
+135-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:139:13-141:29
+136                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+136-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:140:17-88
+136-->[androidx.work:work-runtime:2.10.5] /home/essairic/.gradle/caches/transforms-4/f2072d228cd4945c53144f096438ae27/transformed/work-runtime-2.10.5/AndroidManifest.xml:140:25-85
+137            </intent-filter>
+138        </receiver>
+139
+140        <uses-library
+140-->[androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+141            android:name="androidx.window.extensions"
+141-->[androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+142            android:required="false" />
+142-->[androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+143        <uses-library
+143-->[androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+144            android:name="androidx.window.sidecar"
+144-->[androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+145            android:required="false" />
+145-->[androidx.window:window:1.0.0] /home/essairic/.gradle/caches/transforms-4/4e6e5b35751d21d949274b75b5b05442/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+146
+147        <service
+147-->[androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+148            android:name="androidx.room.MultiInstanceInvalidationService"
+148-->[androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+149            android:directBootAware="true"
+149-->[androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+150            android:exported="false" />
+150-->[androidx.room:room-runtime:2.6.1] /home/essairic/.gradle/caches/transforms-4/ca507f126c47331f9abbaa50b3caa19c/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+151
+152        <receiver
+152-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+153            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+153-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+154            android:directBootAware="false"
+154-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+155            android:enabled="true"
+155-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+156            android:exported="true"
+156-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+157            android:permission="android.permission.DUMP" >
+157-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+158            <intent-filter>
+158-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+159                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+159-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+159-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+160            </intent-filter>
+161            <intent-filter>
+161-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+162                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+162-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+162-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+163            </intent-filter>
+164            <intent-filter>
+164-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+165                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+165-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+165-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+166            </intent-filter>
+167            <intent-filter>
+167-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+168                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+168-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+168-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/essairic/.gradle/caches/transforms-4/8ad8541abfeed8044efa6b5b846d36f9/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+169            </intent-filter>
+170        </receiver>
+171    </application>
+172
+173</manifest>
